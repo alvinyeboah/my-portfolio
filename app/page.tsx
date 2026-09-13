@@ -586,7 +586,7 @@ export default function Home() {
             <SectionHeading>Selected Projects</SectionHeading>
 
             <div className="grid gap-24">
-              {[0, 1, 3, 4].map((projectIndex, displayIndex) => (
+              {[1, 7, 10, 8, 2].map((projectIndex, displayIndex) => (
                 <ProjectShowcase key={projectIndex} project={projects[projectIndex]} index={displayIndex} />
               ))}
             </div>
