@@ -167,7 +167,7 @@ const education = [
   {
     period: "2018 - 2022",
     degree: "A Level Science, O Level Science",
-    institution: "Ghana Christian High School",
+    institution: "Homeschooled",
     description: "Foundation in mathematics and sciences",
     courses: ["Mathematics", "Physics", "Computer Science", "Chemistry"],
   },
